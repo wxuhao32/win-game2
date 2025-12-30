@@ -1,3 +1,8 @@
+function setVh(){
+  document.documentElement.style.setProperty("--vh", `${window.innerHeight}px`);
+}
+window.addEventListener("resize", setVh);
+setVh();
 import { createUI } from "./ui.js";
 import { GameManager } from "./gameManager.js";
 import { Minesweeper } from "./games/minesweeper.js";
@@ -59,3 +64,4 @@ ui.onDifficulty((level)=>{
 
 window.addEventListener("hashchange", route);
 route();
+
